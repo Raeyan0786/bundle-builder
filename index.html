@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bundle Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <h1>Buy 3 and Save 30%</h1>
+    </header>
+
+    <section class="content">
+      <section class="products" id="products"></section>
+
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-inner">
+          <h2>Create a Bundle</h2>
+          <p class="hint">Add at least <strong>3 products</strong> and Save 30%.</p>
+
+          <div class="progress-wrap">
+            <div class="progress-bar">
+              <div class="progress" id="progress"></div>
+            </div>
+            <p class="progress-text"></p>
+          </div>
+
+          <div class="selected-list" id="selected-list"></div>
+
+          <div class="summary">
+            <div class="row discount">
+              <span>Discount</span>
+              <span id="discount-amount">-$0.00</span>
+            </div>
+            <div class="row subtotal">
+              <span>Subtotal</span>
+              <span id="subtotal-amount">$0.00</span>
+            </div>
+            <button class="cta" id="cta" disabled>Add 3 Items to Proceed</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
